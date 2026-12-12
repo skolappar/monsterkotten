@@ -1,5 +1,34 @@
 # Vad kommer sen? – mönster med Kotten
 
+Vad kommer sen? – mönster med Kotten is a learning app for children on [Skolappar](https://www.skolappar.org).
+
+## Play it
+
+**https://monsterkotten.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
+In the catalogue: https://www.skolappar.org/app/monsterkotten
+
+> Mönster med Kotten: vad kommer sen på pärlbandet, tåget och staketet? Hitta det som fattas, lyssna på ljudmönster och gör ett eget mönster.
+
+## About Skolappar
+
+[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
+children, made by parents who build apps for their own children with their AI agents. The apps are open
+source: free to play, free to share and free to build on.
+
+## Build your own
+
+Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
+build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
+
+Publish the app wherever you like:
+
+- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
+  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
+  pictures in Skolappar's style and AI of its own.
+- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
+
+## About this app
+
 Mönster med Kotten: vad kommer sen på pärlbandet, tåget och staketet? Hitta det som fattas, lyssna på ljudmönster och gör ett eget mönster.
 
 ![Vad kommer sen? – mönster med Kotten](https://www.skolappar.org/images/462c40d7b017a84e925ef0d81f870c0b.png)
@@ -77,3 +106,7 @@ Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https:
 ## Licens
 
 Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
+
+## License
+
+MIT – free to use, share and change. See [LICENSE](LICENSE).
